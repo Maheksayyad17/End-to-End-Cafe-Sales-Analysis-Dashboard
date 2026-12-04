@@ -52,7 +52,7 @@ This project analyzes cafe sales data using Python for data cleaning and Power B
 
 
 
-!\[Dashboard Preview](dashboard.png)
+!\[Dashboard Preview](Cafe\_Dashboard.png)
 
 
 
