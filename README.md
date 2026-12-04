@@ -1,70 +1,70 @@
-\# ☕ End-to-End Cafe Sales Analysis Dashboard
+# ☕ End-to-End Cafe Sales Analysis Dashboard
 
 
 
-\## 📌 Project Overview
+## 📌 Project Overview
 
 This project analyzes cafe sales data using Python for data cleaning and Power BI for interactive visualization. The dashboard provides insights into sales performance, customer behavior, and product trends to support business decision-making.
 
 
 
-\## 🛠️ Tech Stack
+## 🛠️ Tech Stack
 
-\- Python
+- Python
 
-\- Pandas
+- Pandas
 
-\- Jupyter Notebook
+- Jupyter Notebook
 
-\- Microsoft Excel
+- Microsoft Excel
 
-\- Power BI
-
-
-
-\## 📂 Project Files
-
-\- 📊 Cafe\_Sales\_Dashboard.pbix
-
-\- 📒 data\_cleaning.ipynb
-
-\- 📁 Cafe\_Sales\_Data.xlsx
-
-\- 🖼️ dashboard.png
+- Power BI
 
 
 
-\## 📈 Key Features
+## 📂 Project Files
 
-\- Data cleaning and preprocessing using Python (Pandas)
+- 📊 Cafe\_Sales\_Dashboard.pbix
 
-\- Interactive Power BI dashboard
+- 📒 data\_cleaning.ipynb
 
-\- Sales trend analysis
+- 📁 Cafe\_Sales\_Data.xlsx
 
-\- Product performance analysis
-
-\- Business insights through visualizations
+- 🖼️ dashboard.png
 
 
 
-\## 📷 Dashboard Preview
+## 📈 Key Features
+
+- Data cleaning and preprocessing using Python (Pandas)
+
+- Interactive Power BI dashboard
+
+- Sales trend analysis
+
+- Product performance analysis
+
+- Business insights through visualizations
 
 
 
-!\[Dashboard Preview](Cafe\_Dashboard.png)
+## 📷 Dashboard Preview
 
 
 
-\## 🚀 Skills Demonstrated
+![Dashboard Preview](Cafe_Dashboard.png)
 
-\- Data Cleaning
 
-\- Data Analysis
 
-\- Data Visualization
+## 🚀 Skills Demonstrated
 
-\- Dashboard Development
+- Data Cleaning
 
-\- Business Intelligence
+- Data Analysis
+
+- Data Visualization
+
+- Dashboard Development
+
+- Business Intelligence
 
